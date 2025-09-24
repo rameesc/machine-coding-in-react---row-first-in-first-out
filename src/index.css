@@ -1,0 +1,24 @@
+*{
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+.conatiner{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+}
+.rows-conatiner{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  
+}
+.row{
+  background-color: aqua;
+  width: 80px;
+  border: 2px solid rgba(0, 0, 0, 0.377);
+  height: 80px;
+  cursor: pointer;
+}
